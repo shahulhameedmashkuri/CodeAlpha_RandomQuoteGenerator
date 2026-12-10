@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QuoteVerse | Random Quote Generator</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">✨ QuoteVerse</div>
+            <h1>Random Quote Generator</h1>
+            <p>Discover inspiration, one quote at a time.</p>
+        </header>
+
+        <!-- Daily Quote -->
+        <section class="daily-section">
+            <h2>🌅 Quote of the Day</h2>
+            <p id="dailyQuote"></p>
+            <span id="dailyAuthor"></span>
+        </section>
+
+        <!-- Category -->
+        <section class="category-section">
+
+            <label for="category">Choose a Category</label>
+
+            <select id="category">
+                <option value="All">All Categories</option>
+                <option value="Motivation">Motivation</option>
+                <option value="Success">Success</option>
+                <option value="Life">Life</option>
+                <option value="Education">Education</option>
+            </select>
+
+        </section>
+
+        <!-- Search -->
+        <section class="search-section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search quotes or authors..."
+            >
+
+        </section>
+
+        <!-- Main Quote -->
+        <section class="quote-box">
+
+            <div class="quote-icon">❝</div>
+
+            <p id="quote">Loading quote...</p>
+
+            <h3 id="author">- Unknown</h3>
+
+            <span id="quoteCategory"></span>
+
+        </section>
+
+        <!-- Counter -->
+        <div class="quote-counter">
+            📊 Quotes Viewed:
+            <span id="quoteCount">0</span>
+        </div>
+
+        <!-- Buttons -->
+        <section class="buttons">
+
+            <button id="newQuoteBtn">🔄 New Quote</button>
+
+            <button id="copyBtn">📋 Copy Quote</button>
+
+            <button id="favoriteBtn">❤️ Add Favorite</button>
+
+            <button id="shareBtn">📤 Share Quote</button>
+
+        </section>
+
+        <!-- Favorites -->
+        <section class="favorites-section">
+
+            <h2>❤️ My Favorite Quotes</h2>
+
+            <div id="favorites">
+                <p class="empty-message">No favorite quotes yet.</p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Made with ❤️ | QuoteVerse</p>
+            <p>Stay Inspired. Keep Growing.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
